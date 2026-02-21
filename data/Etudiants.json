@@ -1,0 +1,183 @@
+
+[
+  {
+    "id": 1,
+    "nom": "Emma Dupont",
+    "pays": "France",
+    "filiere": "Informatique",
+    "specialite": "Développement Web",
+    "couleur": "Violet",
+    "photo": "https://img.daisyui.com/images/profile/demo/2@94.webp"
+  },
+  {
+    "id": 2,
+    "nom": "Lucas Martin",
+    "pays": "France",
+    "filiere": "Génie Civil",
+    "specialite": "Structures",
+    "couleur": "Bleu",
+    "photo": "https://img.daisyui.com/images/profile/demo/3@94.webp"
+  },
+  {
+    "id": 3,
+    "nom": "Chloé Bernard",
+    "pays": "Belgique",
+    "filiere": "Électronique",
+    "specialite": "Systèmes embarqués",
+    "couleur": "Rouge",
+    "photo": "https://img.daisyui.com/images/profile/demo/4@94.webp"
+  },
+  {
+    "id": 4,
+    "nom": "Hugo Petit",
+    "pays": "France",
+    "filiere": "Informatique",
+    "specialite": "Intelligence Artificielle",
+    "couleur": "Vert",
+    "photo": "https://img.daisyui.com/images/profile/demo/5@94.webp"
+  },
+  {
+    "id": 5,
+    "nom": "Léa Robert",
+    "pays": "Canada",
+    "filiere": "Génie Mécanique",
+    "specialite": "Robotique",
+    "couleur": "Orange",
+    "photo": "https://img.daisyui.com/images/profile/demo/2@94.webp"
+  },
+  {
+    "id": 6,
+    "nom": "Thomas Richard",
+    "pays": "France",
+    "filiere": "Génie Électrique",
+    "specialite": "Énergie",
+    "couleur": "Jaune",
+    "photo": "https://img.daisyui.com/images/profile/demo/3@94.webp"
+  },
+  {
+    "id": 7,
+    "nom": "Camille Durand",
+    "pays": "Suisse",
+    "filiere": "Hydraulique",
+    "specialite": "Traitement des eaux",
+    "couleur": "Turquoise",
+    "photo": "https://img.daisyui.com/images/profile/demo/4@94.webp"
+  },
+  {
+    "id": 8,
+    "nom": "Nathan Moreau",
+    "pays": "France",
+    "filiere": "Informatique",
+    "specialite": "Cybersécurité",
+    "couleur": "Gris",
+    "photo": "https://img.daisyui.com/images/profile/demo/5@94.webp"
+  },
+  {
+    "id": 9,
+    "nom": "Sarah Simon",
+    "pays": "Maroc",
+    "filiere": "Génie Civil",
+    "specialite": "Bâtiment",
+    "couleur": "Rose",
+    "photo": "https://img.daisyui.com/images/profile/demo/2@94.webp"
+  },
+  {
+    "id": 10,
+    "nom": "Enzo Laurent",
+    "pays": "Italie",
+    "filiere": "Énergie Renouvelable",
+    "specialite": "Solaire",
+    "couleur": "Or",
+    "photo": "https://img.daisyui.com/images/profile/demo/3@94.webp"
+  },
+  {
+    "id": 11,
+    "nom": "Jade Michel",
+    "pays": "France",
+    "filiere": "Environnement",
+    "specialite": "Développement durable",
+    "couleur": "Vert forêt",
+    "photo": "https://img.daisyui.com/images/profile/demo/4@94.webp"
+  },
+  {
+    "id": 12,
+    "nom": "Louis Lefebvre",
+    "pays": "Belgique",
+    "filiere": "Informatique",
+    "specialite": "Base de données",
+    "couleur": "Bordeaux",
+    "photo": "https://img.daisyui.com/images/profile/demo/5@94.webp"
+  },
+  {
+    "id": 13,
+    "nom": "Manon Garcia",
+    "pays": "Espagne",
+    "filiere": "Génie Mécanique",
+    "specialite": "Aéronautique",
+    "couleur": "Argent",
+    "photo": "https://img.daisyui.com/images/profile/demo/2@94.webp"
+  },
+  {
+    "id": 14,
+    "nom": "Gabriel David",
+    "pays": "France",
+    "filiere": "Génie Électrique",
+    "specialite": "Automatisme",
+    "couleur": "Cuivre",
+    "photo": "https://img.daisyui.com/images/profile/demo/3@94.webp"
+  },
+  {
+    "id": 15,
+    "nom": "Lina Bertrand",
+    "pays": "Tunisie",
+    "filiere": "Hydraulique",
+    "specialite": "Irrigation",
+    "couleur": "Bleu ciel",
+    "photo": "https://img.daisyui.com/images/profile/demo/4@94.webp"
+  },
+  {
+    "id": 16,
+    "nom": "Adam Muller",
+    "pays": "Allemagne",
+    "filiere": "Informatique",
+    "specialite": "Développement Mobile",
+    "couleur": "Noir",
+    "photo": "https://img.daisyui.com/images/profile/demo/5@94.webp"
+  },
+  {
+    "id": 17,
+    "nom": "Zoé Leroy",
+    "pays": "France",
+    "filiere": "Génie Civil",
+    "specialite": "Travaux publics",
+    "couleur": "Marron",
+    "photo": "https://img.daisyui.com/images/profile/demo/2@94.webp"
+  },
+  {
+    "id": 18,
+    "nom": "Raphaël Fournier",
+    "pays": "Sénégal",
+    "filiere": "Énergie Renouvelable",
+    "specialite": "Éolien",
+    "couleur": "Blanc",
+    "photo": "https://img.daisyui.com/images/profile/demo/3@94.webp"
+  },
+  {
+    "id": 19,
+    "nom": "Inès Girard",
+    "pays": "France",
+    "filiere": "Environnement",
+    "specialite": "Gestion des déchets",
+    "couleur": "Mauve",
+    "photo": "https://img.daisyui.com/images/profile/demo/4@94.webp"
+  },
+  {
+    "id": 20,
+    "nom": "Jules Bonnet",
+    "pays": "Côte d'Ivoire",
+    "filiere": "Informatique",
+    "specialite": "Réseaux",
+    "couleur": "Indigo",
+    "photo": "https://img.daisyui.com/images/profile/demo/5@94.webp"
+  }
+]
